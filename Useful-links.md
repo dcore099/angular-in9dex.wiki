@@ -1,0 +1,1 @@
+[type script guide](https://www.typescripttutorial.net/)
